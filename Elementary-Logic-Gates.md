@@ -1,5 +1,17 @@
 More detail coming soon...
 
+## Logic Chips
+* Nand (starting point for everything)
+* Not
+* And
+* Or
+* Xor
+* Mux
+* DMux
+* Multi-bit / Multi-way versions of the above
+
+## Resources
+
 * http://logic.ly & http://sontrak.com/downloads.html
 * Boolean circuits from truth tables: http://www.allaboutcircuits.com/textbook/digital/chpt-7/converting-truth-tables-boolean-expressions/
 * Simplification of circuits using the properties of boolean algebra + Demorgan's Theorems: http://www.allaboutcircuits.com/textbook/digital/chpt-7/boolean-algebraic-properties/
