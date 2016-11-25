@@ -7,6 +7,7 @@ More details coming soon...
 * Incrementer 
 
 ## Observations
+* ALU design is very clever. By creating simple logic circuits that can negate and/or zero out x and y inputs based upon binary input patterns, plus a simple AND gate, we can do many math basic operations. Walk through some examples.
 * Importance/relevance of Two's Complement (Radix complement)
 * Multibit AND - if you AND anything with -1(in twos complement form), you get the original number  
       0111001000  <---- 456 in decimal  
