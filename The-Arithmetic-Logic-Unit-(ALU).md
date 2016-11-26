@@ -14,3 +14,5 @@ More details coming soon...
     & 1111111111  <---- -1 in decimal (twos complement)  
     ------------  
       0111001000  <---- 456   
+
+Next: [Sequential Logic & Memory Circuits](https://github.com/Matt-Hornsby/build-a-computer/wiki/Sequential-Logic-&-Memory-Circuits)
