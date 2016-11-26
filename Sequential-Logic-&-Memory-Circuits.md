@@ -1,0 +1,2 @@
+Up until now, we have only dealt with so-called combinatorial circuits. That is, circuits which provide a variety of outputs based upon what their inputs are set to **_right now_**. While these form the basis of everything to follow - the next layer of abstraction requires us to store values for later use. For the first time, we now have a concept of time in the system. Not only do we need to be able to act on signals that are happening this instant, we now need to know what happened previously. 
+
