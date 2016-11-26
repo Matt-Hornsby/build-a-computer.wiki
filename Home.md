@@ -3,3 +3,5 @@ Ever wondered what makes a computer tick? How it actually works deep down? The g
 In this project, I'll be walking through the process of doing just that - building an entire computing platform from elementary logic gates all the way to a high-level programming language, stopping along the way to create all of the bits in the middle: logic circuits, memory chips, arithmetic units, compilers, and more. If you are following along and don't know anything about these things - don't worry! I'll be describing these things in more detail as I go along. If you already have an education or experience in computer science, I hope you will take something new away from this project as well. If you want to cement your knowledge in a very tangible way - this is the project for you.
 
 The plan is to start from the very beginning - logic circuits. These are the lego building blocks from which everything else is built. They form the ability to make decisions, to store values, to perform computation. So lets get started!
+
+[Elementary Logic Gates](https://github.com/Matt-Hornsby/build-a-computer/wiki/Elementary-Logic-Gates)
